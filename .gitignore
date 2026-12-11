@@ -1,0 +1,24 @@
+# Build outputs
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+
+# IDE
+.settings/
+.project
+.cproject
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# CubeMX generated (optional, keep if you want full project)
+# *.ioc
